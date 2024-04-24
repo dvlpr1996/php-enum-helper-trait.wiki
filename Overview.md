@@ -1,5 +1,3 @@
-# Overview
-
 The EnumHelperTrait provides methods to perform various operations on enums, including generating enum cases, converting enums to arrays, JSON, and XML, checking enum existence, and more.
 
 ## Requirements
